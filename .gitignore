@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.local
+dist/
+.amplify/
+*.log
+.DS_Store
