@@ -5,3 +5,4 @@ dist/
 .amplify/
 *.log
 .DS_Store
+.aws/

@@ -71,3 +71,14 @@ Project Action Router は **単独で完結するプロダクト** です。Amaz
 | Phase 1（予選 MVP） | 〜5/30 | コア判定ロジック + PM Dashboard |
 | Phase 2（決勝） | 〜6/26 | チャット + 外部連携 API + Cognito + AWS デプロイ |
 | Phase 3（将来） | ハッカソン後 | 実プロジェクト管理ツール連携（Read-only 優先） |
+
+## 開発環境
+
+Docker で環境を統一しています。詳細は [docs/SETUP.md](docs/SETUP.md) を参照。
+
+```bash
+git clone https://github.com/okajun35/project-action-router.git
+cd project-action-router
+docker compose up -d
+docker compose exec dev bash
+```
