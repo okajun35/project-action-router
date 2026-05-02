@@ -300,3 +300,27 @@
 **Context**: Units Generation - Step 18 (Record Approval). Inception Phase complete.
 
 ---
+
+## Functional Design (Unit 1 P0) - Plan Created
+**Timestamp**: 2026-05-02T03:00:00Z
+**User Input**: "はじめて"
+**AI Response**: Created unit1-core-engine-functional-design-plan.md with 4 generation steps and 3 questions (current date handling, circular dependency handling, normalization max values). Working on develop branch.
+**Context**: Construction Phase - Functional Design Unit 1 P0 - Steps 1-4
+
+---
+
+## Functional Design (Unit 1 P0) - Artifacts Generated
+**Timestamp**: 2026-05-02T03:10:00Z
+**User Input**: "回答済み" (Q1:B reference_date, Q2:A circular=計算不能+Confidence低下, Q3:B 固定上限値)
+**AI Response**: Generated 3 functional design artifacts: domain-entities.md (input/intermediate/output TypeScript interfaces), business-logic-model.md (7-step processing flow with detailed algorithms for each component), business-rules.md (13 business rules BR-01 to BR-13 covering data completion, circular dependency, normalization, classification priority, escalation/consult/share/report/hold/no-action conditions, confidence calculation, anti-blame design, reference date).
+**Context**: Construction Phase - Functional Design Unit 1 P0 - Steps 5-6
+
+---
+
+## Functional Design (Unit 1 P0) - Approved
+**Timestamp**: 2026-05-02T03:15:00Z
+**User Input**: "承認します。"
+**AI Response**: Functional Design Unit 1 P0 approved. Updated aidlc-state.md. Next: Code Generation Unit 1 P0.
+**Context**: Construction Phase - Functional Design Step 9 (Record Approval)
+
+---

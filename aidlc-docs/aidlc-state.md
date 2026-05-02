@@ -4,7 +4,7 @@
 - **Project Name**: Project Action Router — 催促ゼロ、判断待ちゼロ
 - **Project Type**: Greenfield
 - **Start Date**: 2026-05-02T00:00:00Z
-- **Current Stage**: CONSTRUCTION - Functional Design (Unit 1: Core Engine)
+- **Current Stage**: CONSTRUCTION - Code Generation (Unit 1: Core Engine P0)
 
 ## Workspace State
 - **Existing Code**: No
@@ -23,7 +23,7 @@
 - [x] INCEPTION - Workflow Planning
 - [x] INCEPTION - Application Design (COMPLETED)
 - [x] INCEPTION - Units Generation (COMPLETED)
-- [ ] CONSTRUCTION - Functional Design (EXECUTE, per-unit)
+- [x] CONSTRUCTION - Functional Design (Unit 1 P0 COMPLETED)
 - [ ] CONSTRUCTION - NFR Requirements (SKIP — NFR-01〜NFR-07 で定義済み)
 - [ ] CONSTRUCTION - NFR Design (SKIP — NFR Requirements スキップのため)
 - [ ] CONSTRUCTION - Infrastructure Design (SKIP — 最小構成図と権限境界は Application Design に含める)
