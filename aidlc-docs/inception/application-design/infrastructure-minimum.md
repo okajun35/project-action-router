@@ -16,7 +16,7 @@
 │             v                      v                         │
 │  ┌─────────────────┐   ┌─────────────────────────┐          │
 │  │  API Gateway     │   │  Amplify Functions      │          │
-│  │  (API Key 認証)  │   │  (SDK 直接呼び出し)     │          │
+│  │  (認証なし — ハッカソンスコープ)  │   │  (SDK 直接呼び出し)     │          │
 │  └────────┬────────┘   └──────────┬──────────────┘          │
 │           v                       v                          │
 │  ┌─────────────────┐   ┌─────────────────────────┐          │
@@ -31,17 +31,11 @@
 │  │     │ │  Logs    │   │ (Claude Haiku)   │                │
 │  └─────┘ └──────────┘   └─────────────────┘                │
 │                                                             │
-│  Phase 2 追加:                                              │
-│  ┌─────────────────┐                                        │
-│  │ Amazon Cognito   │                                       │
-│  │ (User Pool)      │                                       │
-│  └─────────────────┘                                        │
-│                                                             │
 └─────────────────────────────────────────────────────────────┘
 
 外部連携（Phase 2 以降）:
   Quick MCP / Slack Bot / Teams Bot
-    → API Gateway (API Key) → Lambda A
+    → API Gateway → Lambda A
 ```
 
 ## 権限境界（IAM ロール）
@@ -77,7 +71,7 @@
   "Action": [
     "bedrock:InvokeModel"
   ],
-  "Resource": "arn:aws:bedrock:*:*:model/anthropic.claude-3-haiku-*"
+  "Resource": "arn:aws:bedrock:ap-northeast-1:*:model/anthropic.claude-3-haiku-*"
 }
 ```
 ```json
@@ -112,13 +106,5 @@
 
 ### API Gateway
 
-- **Phase 1**: API Key 認証（Usage Plan + API Key）
-- **Phase 2**: API Key 認証を維持。Cognito はフロントエンドのログインのみ
+- ハッカソンスコープでは認証なし。将来の本番運用時に API Key または Cognito Authorizer を検討する
 - レート制限: 100 req/sec（デモ規模では十分）
-
-### Phase 2: Cognito
-
-- Cognito User Pool にデモ用ユーザーを事前登録（PM 山崎、担当者 佐藤、PO/PdM 鈴木、Tech Lead 田中）
-- フロントエンドで Amplify Auth を使用してログイン
-- ログインユーザーの属性（role）に応じて PM ビュー / 担当者ビューを自動切り替え
-- API Gateway の認証には使わない（API Key で保護）

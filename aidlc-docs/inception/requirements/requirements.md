@@ -586,8 +586,7 @@ LLM を使って、デモ用・テスト用のサンプルデータを生成す�
 - **言語**: 日本語のみ
 
 ### NFR-02: 認証
-- **Phase 1（5/30 予選）**: 認証なし。担当者切り替えはドロップダウンで選択
-- **Phase 2（6/26 決勝）**: Amplify Auth（Cognito）を導入。ログインユーザーに応じて PM ビュー / 担当者ビューを自動切り替え。デモ用ユーザー（PM 山崎、担当者 佐藤、PO/PdM 鈴木、Tech Lead 田中）を Cognito に事前登録
+- ハッカソンスコープでは認証なし。担当者切り替えはドロップダウンで選択。Cognito 等の認証基盤はハッカソン後の本番運用拡張として将来検討する
 
 ### NFR-03: パフォーマンス
 - サンプルデータ規模で判定完了まで数秒以内
@@ -602,9 +601,8 @@ LLM を使って、デモ用・テスト用のサンプルデータを生成す�
 ### NFR-05: セキュリティ最低限（MVP）
 - S3 バケット: パブリックアクセスブロック有効、IAM ポリシーで Lambda からのみ読み取り許可
 - Lambda: 最小権限の IAM ロール（S3 読み取り、Bedrock InvokeModel、CloudWatch Logs 書き込みのみ）
-- Bedrock: 使用モデルのみ InvokeModel を許可（ワイルドカード不可）
+- Bedrock: 使用モデルファミリーのみ InvokeModel を許可。リージョンは利用リージョンに限定
 - Amplify Hosting: HTTPS のみ（デフォルト）
-- 認証は MVP では不要だが、API Gateway を使う場合は API Key or IAM 認証を検討
 
 ### NFR-06: ログ・監視（MVP 最低限）
 - Lambda のエラーログ: CloudWatch Logs に自動出力
@@ -670,7 +668,7 @@ LLM を使って、デモ用・テスト用のサンプルデータを生成す�
 | 17 | 既存チケットの品質診断・不足情報の指摘 | ✅ |
 | 18 | Decision Options + トレードオフの詳細表示 | ✅ |
 | 19 | AWS 上へのデプロイ（Amplify Hosting） | ✅ |
-| 20 | 認証（Amplify Auth / Cognito） | ✅ |
+| 20 | 認証（Amplify Auth / Cognito） | ⏳ ハッカソン後 |
 | 21 | 判定結果の履歴保存・時系列比較（DynamoDB） | ⏳ 余裕があれば |
 | 22 | Outcome Feedback Loop | ⏳ 余裕があれば |
 | 23 | Stakeholder Impact Matrix | ⏳ 余裕があれば |

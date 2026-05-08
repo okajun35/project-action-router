@@ -5,14 +5,14 @@
 | コンポーネント | 依存先 | 依存の種類 |
 |---|---|---|
 | C1: Sample Adapter | S3 | I/O（データ読み込み） |
-| C2: Context Packet Builder | C1, C9（keyword） | データ入力 |
+| C2: Context Packet Builder | C1（Issue[], Role[], Milestone[]）, C9（DecisionSignal[]） | データ入力 |
 | C3: Metric Calculator | C2 | データ入力 |
 | C4: Scorer | C3, C13 | データ入力 + 設定 |
 | C5: Action Classifier | C4, C13 | データ入力 + 設定 |
 | C6: Action Router | C5, C2（roles, graph） | データ入力 |
 | C7: Escalation Pkg Builder | C6, C2 | データ入力 |
 | C8: Message Generator | C6 or C7, Bedrock | データ入力 + AI |
-| C9: Decision Wait Detector | C2（conversations）, Bedrock（P1a） | データ入力 + AI |
+| C9: Decision Wait Detector | C1（Conversation[]）, Bedrock（P1a） | データ入力 + AI |
 | C10: PM Dashboard | Lambda A（API Gateway） | API 呼び出し |
 | C11: Member View | Lambda A（API Gateway） | API 呼び出し |
 | C12: Chat Interface | Lambda B（SDK） | SDK 呼び出し |

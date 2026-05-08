@@ -122,7 +122,7 @@
 1. **Lambda A（API Gateway）**: Phase 2 で外部連携 API としてそのまま公開可能。Quick MCP / Slack Bot / Teams Bot からも呼べる。API Key で保護
 2. **Lambda B（SDK）**: 内部処理のみ。外部に公開する必要がない。API Gateway の設定が不要でシンプル。Amplify SDK 経由で直接呼ぶ
 
-**Phase 2 での認証**:
-- Cognito はフロントエンドのログインのみに使用
-- API Gateway は API Key で保護（Cognito Authorizer は使わない）
-- 外部クライアントには API Key を発行
+### 認証方針
+- ハッカソンスコープでは認証なし
+- API Gateway は認証なしで公開（デモ用）
+- 本番運用時は Cognito Authorizer または API Key を検討

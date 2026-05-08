@@ -4,12 +4,12 @@
 - **Project Name**: Project Action Router — 催促ゼロ、判断待ちゼロ
 - **Project Type**: Greenfield
 - **Start Date**: 2026-05-02T00:00:00Z
-- **Current Stage**: CONSTRUCTION - Functional Design (Unit 1: Core Engine)
+- **Current Stage**: INCEPTION PHASE COMPLETE (書類審査提出済み)
 
 ## Workspace State
 - **Existing Code**: No
 - **Reverse Engineering Needed**: No
-- **Workspace Root**: /home/hddwm390/pm-action-router (workspace root)
+- **Workspace Root**: /home/hddwm390/work/ai-dlc-hackson
 
 ## Code Location Rules
 - **Application Code**: Workspace root (NEVER in aidlc-docs/)

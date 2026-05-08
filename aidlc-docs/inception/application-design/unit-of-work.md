@@ -112,8 +112,8 @@
 |---|---|
 | **デプロイ先** | Amplify Hosting |
 | **コンポーネント** | C10, C11, C12 |
-| **Phase** | P0（C10）/ P1b（C11）/ Phase 2（C12, Cognito） |
-| **責務** | PM Dashboard、担当者ビュー、チャット、認証（Phase 2） |
+| **Phase** | P0（C10）/ P1b（C11）/ Phase 2（C12） |
+| **責務** | PM Dashboard、担当者ビュー、チャット |
 | **テスト** | Playwright |
 
 #### 内部モジュール構成
