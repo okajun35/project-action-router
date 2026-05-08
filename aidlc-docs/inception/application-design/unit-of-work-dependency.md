@@ -38,7 +38,7 @@ Phase 1 (P1b):
   Unit 3 (担当者ビュー追加)
 
 Phase 2:
-  Unit 3 (チャット + Cognito)
+  Unit 3 (チャット)
 ```
 
 ## 並行開発の可能性

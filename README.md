@@ -69,5 +69,5 @@ Project Action Router は **単独で完結するプロダクト** です。Amaz
 | Phase | 日程 | 目標 |
 |---|---|---|
 | Phase 1（予選 MVP） | 〜5/30 | コア判定ロジック + PM Dashboard |
-| Phase 2（決勝） | 〜6/26 | チャット + 外部連携 API + Cognito + AWS デプロイ |
+| Phase 2（決勝） | 〜6/26 | チャット + 外部連携 API + AWS デプロイ |
 | Phase 3（将来） | ハッカソン後 | 実プロジェクト管理ツール連携（Read-only 優先） |

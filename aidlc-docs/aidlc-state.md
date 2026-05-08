@@ -9,7 +9,7 @@
 ## Workspace State
 - **Existing Code**: No
 - **Reverse Engineering Needed**: No
-- **Workspace Root**: /home/hddwm390/work/ai-dlc-hackson
+- **Workspace Root**: `~/work/ai-dlc-hackson`（ホームディレクトリ配下の作業ディレクトリ）
 
 ## Code Location Rules
 - **Application Code**: Workspace root (NEVER in aidlc-docs/)

@@ -10,7 +10,7 @@
 | [component-methods.md](./component-methods.md) | 各コンポーネントのメソッドシグネチャ |
 | [services.md](./services.md) | 3 サービス（Lambda A / Lambda B / Frontend）の定義・ADR |
 | [component-dependency.md](./component-dependency.md) | 依存マトリクス・データフロー・ビルド順序 |
-| [infrastructure-minimum.md](./infrastructure-minimum.md) | 最小構成図・権限境界（IAM / S3 / API Gateway / Cognito） |
+| [infrastructure-minimum.md](./infrastructure-minimum.md) | 最小構成図・権限境界（IAM / S3 / API Gateway） |
 
 ---
 
